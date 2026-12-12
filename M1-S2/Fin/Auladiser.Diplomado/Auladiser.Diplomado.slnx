@@ -1,0 +1,27 @@
+<Solution>
+  <Folder Name="/M1S203/" />
+  <Folder Name="/M1S203/1. SOLID/">
+    <Project Path="M1S203/M1S203WS01.csproj" />
+    <Project Path="M1S203AS01/M1S203AS01.csproj" Id="cdfa3e41-8b58-410d-a59a-3f82c30c2451" />
+  </Folder>
+  <Folder Name="/M1S203/2. SOLID/">
+    <Project Path="M1S203AS02/M1S203AS02.csproj" Id="4620d9d9-6152-4906-a7ff-8d49e3559163" />
+    <Project Path="M1S203WS02/M1S203WS02.csproj" Id="e78f26ed-8dc5-4439-9d2f-57eb168949f6" />
+  </Folder>
+  <Folder Name="/M1S203/3. SOLID/">
+    <Project Path="M1S203AS03/M1S203AS03.csproj" Id="8b731577-b62b-476f-8dd6-c43b1cc4ae34" />
+    <Project Path="M1S203WS03/M1S203WS03.csproj" Id="23611500-cd31-4f92-9a86-4176879fe7ad" />
+  </Folder>
+  <Folder Name="/M1S203/4. SOLID/">
+    <Project Path="M1S203AS04/M1S203AS04.csproj" Id="66963601-6b18-4a67-bb09-ea6ef8b415e8" />
+    <Project Path="M1S203WS04/M1S203WS04.csproj" Id="efb46a57-373c-41bd-875e-e04745a67ef5" />
+  </Folder>
+  <Folder Name="/M1S203/5. SOLID/">
+    <Project Path="M1S203AS05/M1S203AS05.csproj" Id="f1ab292f-626e-4e39-ab1e-67545fbfb25e" />
+    <Project Path="M1S203WS05/M1S203WS05.csproj" Id="8ca091b5-cfdd-4b96-bd5b-a63fee02db6a" />
+  </Folder>
+  <Project Path="M1S201/M1S201.csproj" />
+  <Project Path="M1S202/M1S202.csproj" />
+  <Project Path="M1S20304/M1S204.csproj" Id="374ea1c6-f408-4c57-b981-8302deb4d189" />
+  <Project Path="M1S205/M1S205.csproj" Id="d0937b65-8283-459d-ad6d-6b6c5b429a90" />
+</Solution>
