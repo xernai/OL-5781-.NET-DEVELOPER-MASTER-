@@ -4,11 +4,11 @@
     {
         static void Main(string[] args)
         {
-            Ave gorrion = new Gorrion();
+            Gorrion gorrion = new Gorrion();
             HacerVolar(gorrion);
 
             // Al sustituir Ave por Pinguino, se rompe la expectativa del contrato
-            Ave pinguino = new Pinguino();
+            Pinguino pinguino = new Pinguino();
             HacerVolar(pinguino);
         }
 

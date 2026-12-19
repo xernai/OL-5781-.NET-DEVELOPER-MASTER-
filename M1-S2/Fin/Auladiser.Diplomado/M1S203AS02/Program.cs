@@ -8,7 +8,8 @@
             {
                 new CreditCardPayment(),
                 new PayPalPayment(),
-                new UpiPayment()
+                new UpiPayment(),
+                new EfectivoPayment()
             };
 
             var processor = new CheckoutProcessor();
@@ -53,6 +54,14 @@
         public void Pay(IPaymentMethod paymentMethod, decimal amount)
         {
             paymentMethod.ProcessPayment(amount);
+        }
+    }
+
+    class EfectivoPayment : IPaymentMethod
+    {
+        public void ProcessPayment(decimal amount)
+        {
+            Console.WriteLine($"Cobro de ${amount} mediante efectivo.");
         }
     }
 }

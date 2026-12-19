@@ -48,7 +48,11 @@
 
 
         }
-        public int Nombre { get; set; }
+        //public int Nombre { get; set; }
+        public void Grunir()
+        {
+            Console.WriteLine("Gruñir");
+        }
     }
 
     class Pajaro : Animal, Vuelo
@@ -56,6 +60,13 @@
         public void Volar()
         {
             Console.WriteLine("Vuelo");
+        }
+    }
+
+    class Raro : Pajaro
+    {
+        public Raro(int edad)
+        {
         }
     }
 
@@ -76,6 +87,9 @@
 
         static void Main(string[] args)
         {
+            // Una interfaz no se puede instanciar, solo se puede implementar en una clase
+            // Vuelo vuelo = new Vuelo();
+
             int edad = 20;
             edad = 30;
 
@@ -84,14 +98,15 @@
             Console.WriteLine($"Mi nombre es {nombre} y mi edad es: {edad}");
 
             // ------- Instancia de la clase animal
-            //Animal animal = new Animal();
-            //animal.Comer();
+            Animal animal = new Animal();
+            //animal.Costo = 1000;
 
             //animal.Correr();
 
             Oso oso = new Oso(1);
             oso.Comer();
             oso.Correr();
+            oso.Grunir();
             oso.Cantar("oso");
 
             // -- pajaro --

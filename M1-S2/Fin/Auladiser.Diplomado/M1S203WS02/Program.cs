@@ -8,6 +8,7 @@
             paymentService.ProcessPayment("CreditCard", 150.00m);
             paymentService.ProcessPayment("PayPal", 89.50m);
             paymentService.ProcessPayment("UPI", 45.00m);
+            paymentService.ProcessPayment("Efectivo", 120.00m);
         }
     }
 
@@ -26,6 +27,10 @@
             else if (type == "UPI")
             {
                 Console.WriteLine($"Cobro de ${amount} mediante UPI.");
+            }
+            else if (type == "Efectivo")
+            {
+                Console.WriteLine($"Cobro de ${amount} mediante efectivo.");
             }
             else
             {
